@@ -1,0 +1,7 @@
+{"timestamp":"2026-05-04T06:08:01.541982Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-05-04T06:08:01.545864Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/6_parallel_task.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-05-04T06:08:01.606135Z","level":"info","event":"Loading data....,This is final task","logger":"task.stdout"}
+{"timestamp":"2026-05-04T06:08:01.644129Z","level":"info","event":"loading api_data: [10, 20, 30]","logger":"task.stdout"}
+{"timestamp":"2026-05-04T06:08:01.644870Z","level":"info","event":"loading db_data: [400, 500, 600]","logger":"task.stdout"}
+{"timestamp":"2026-05-04T06:08:01.645275Z","level":"info","event":"loading s3_data: [7, 8, 9]","logger":"task.stdout"}
+{"timestamp":"2026-05-04T06:08:01.642516Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":229}
